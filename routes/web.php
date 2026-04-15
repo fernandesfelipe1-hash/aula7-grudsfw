@@ -20,5 +20,6 @@ use App\Http\Controllers\ImagemController;
 //     return view('welcome');
 // });
 
-Route::get('/documentos', [DocumentoController::class, 'index']);
-Route::get('/imagens', [ImagemController::class, 'index']);
+// Route::resource('/documentos', [DocumentoController::class, 'index']);
+Route::resource('/documentos', DocumentoController::class);
+Route::resource('/imagens', [ImagemController::class, 'index']);
