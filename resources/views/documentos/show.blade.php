@@ -1,14 +1,14 @@
 @extends('layouts.app')
 
-@section('title', 'Visualizar Categoria')
+@section('title', 'Visualizar Documento')
 
 @section('content')
-<div class="content-wrapper">
+<!-- <div class="content-wrapper">
     <section class="content-header">
         <div class="container-fluid">
             <div class="d-flex justify-content-between align-items-center flex-wrap">
                 <div>
-                    <h1 class="m-0 text-dark font-weight-bold">Detalhes da Categoria</h1>
+                    <h1 class="m-0 text-dark font-weight-bold">Detalhes da Documento</h1>
                     <small class="text-muted">Visualização completa das informações cadastradas.</small>
                 </div>
                 <div class="mt-2 mt-md-0">
@@ -31,7 +31,7 @@
                         <div class="card-header bg-white border-bottom">
                             <h3 class="card-title font-weight-bold mb-0">
                                 <i class="fas fa-tag text-info mr-1"></i>
-                                Informações da Categoria
+                                Informações da Documento
                             </h3>
                         </div>
 
@@ -112,18 +112,18 @@
                                 <i class="fas fa-tags"></i>
                             </div>
                             <h4 class="font-weight-bold mb-1">{{ $categoria->nome }}</h4>
-                            <p class="text-muted mb-3">Categoria de produtos</p>
+                            <p class="text-muted mb-3">Documento de produtos</p>
 
                             @if($categoria->ativo)
-                                <span class="badge badge-success px-3 py-2">Categoria Ativa</span>
+                                <span class="badge badge-success px-3 py-2">Documento Ativa</span>
                             @else
-                                <span class="badge badge-secondary px-3 py-2">Categoria Inativa</span>
+                                <span class="badge badge-secondary px-3 py-2">Documento Inativa</span>
                             @endif
 
                             <hr>
 
                             <a href="{{ route('categorias.edit', $categoria->id) }}" class="btn btn-warning btn-block mb-2">
-                                <i class="fas fa-edit mr-1"></i> Editar Categoria
+                                <i class="fas fa-edit mr-1"></i> Editar Documento
                             </a>
                             <a href="{{ route('categorias.index') }}" class="btn btn-outline-secondary btn-block">
                                 <i class="fas fa-list mr-1"></i> Ver Todas
@@ -134,5 +134,5 @@
             </div>
         </div>
     </section>
-</div>
+</div> -->
 @endsection
