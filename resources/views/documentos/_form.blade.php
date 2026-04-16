@@ -92,6 +92,30 @@
         </div>
     </div>
 
+    <div class="col-md-8">
+        <div class="form-group">
+            <label for="file" class="font-weight-semibold">Documento PDF
+            <span class="text-danger">*</span></label>
+            <div class="input-group">
+                <div class="input-group-prepend">
+                    <span class="input-group-text bg-light">
+                        <i class="fas fa-tag text-primary"></i>
+                    </span>
+                </div>
+                <input type="file"
+                    name="file"
+                    id="file"
+                    accept=".pdf"
+                    class="form-control @error('file') is-invalid @enderror"
+                    value="{{ old('file', $documento->file ?? '') }}"
+                    placeholder="envie o arquivo">
+            </div>
+            @error('title')
+                <div class="invalid-feedback d-block">{{ $message }}</div>
+            @enderror
+        </div>
+    </div>
+
     <!-- add input de imagem  -->
 
 </div>

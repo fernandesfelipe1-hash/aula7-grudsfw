@@ -12,7 +12,7 @@
                     <small class="text-muted">Preencha os dados para cadastrar um nova imagem.</small>
                 </div>
                 <div class="mt-2 mt-md-0">
-                    <a href="{{ route('imagems.index') }}" class="btn btn-outline-secondary shadow-sm">
+                    <a href="{{ route('imagens.index') }}" class="btn btn-outline-secondary shadow-sm">
                         <i class="fas fa-arrow-left mr-1"></i> Voltar
                     </a>
                 </div>
@@ -30,7 +30,7 @@
                     </h3>
                 </div>
 
-                <form action="{{ route('imagems.store') }}" method="POST">
+                <form action="{{ route('imagens.store') }}" method="POST">
                     @csrf
 
                     <div class="card-body">
@@ -38,7 +38,7 @@
                     </div>
 
                     <div class="card-footer bg-white d-flex justify-content-between">
-                        <a href="{{ route('imagems.index') }}" class="btn btn-light border">
+                        <a href="{{ route('imagens.index') }}" class="btn btn-light border">
                             Cancelar
                         </a>
                         <button type="submit" class="btn btn-primary shadow-sm">

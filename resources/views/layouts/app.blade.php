@@ -10,7 +10,7 @@
     <!-- Google Font -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700">
 
-    @vite(['resources/css/app.css', 'resources/js/app.js'])
+    {{-- @vite(['resources/css/app.css', 'resources/js/app.js']) --}}
 
     <!-- AdminLTE -->
     <link rel="stylesheet" href="https://adminlte.io/themes/v3/dist/css/adminlte.min.css">
@@ -175,35 +175,36 @@
                     role="menu"
                     data-accordion="false">
 
-                    <li class="nav-item">
-                        <a href="{{ route('dash') }}"
+                    <!-- <li class="nav-item">
+                        <a href=""
                            class="nav-link {{ request()->routeIs('dash') ? 'active' : '' }}">
+                           {{-- route('dash') --}}
                             <i class="nav-icon fas fa-tachometer-alt"></i>
                             <p>Dashboard</p>
                         </a>
-                    </li>
+                    </li> -->
 
                     <li class="nav-header text-uppercase">Cadastros</li>
 
                     <li class="nav-item">
-                        <a href="{{ route('categorias.index') }}"
-                           class="nav-link {{ request()->routeIs('categorias.*') ? 'active' : '' }}">
+                        <a href="{{ route('imagens.index') }}"
+                           class="nav-link {{ request()->routeIs('imagens.*') ? 'active' : '' }}">
                             <i class="nav-icon fas fa-tags"></i>
-                            <p>Categorias</p>
+                            <p>Imagens</p>
                         </a>
                     </li>
 
                     <li class="nav-item">
-                        <a href="{{ route('produtos.index') }}"
-                           class="nav-link {{ request()->routeIs('produtos.*') ? 'active' : '' }}">
+                        <a href="{{ route('documentos.index') }}"
+                           class="nav-link {{ request()->routeIs('documentos.*') ? 'active' : '' }}">
                             <i class="nav-icon fas fa-boxes"></i>
-                            <p>Produtos</p>
+                            <p>Documentos</p>
                         </a>
                     </li>
 
-                    <li class="nav-header text-uppercase">Outros</li>
+                    <!-- <li class="nav-header text-uppercase">Outros</li> -->
 
-                    <li class="nav-item">
+                    <!-- <li class="nav-item">
                         <a href="#" class="nav-link">
                             <i class="nav-icon fas fa-chart-line"></i>
                             <p>Relatórios</p>
@@ -215,7 +216,7 @@
                             <i class="nav-icon fas fa-cogs"></i>
                             <p>Configurações</p>
                         </a>
-                    </li>
+                    </li> -->
 
                 </ul>
             </nav>

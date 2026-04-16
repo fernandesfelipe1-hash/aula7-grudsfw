@@ -35,7 +35,7 @@
                     @method('PUT')
 
                     <div class="card-body">
-                        @include('Imagems._form', ['Imagem' => $Imagem])
+                        @include('imagens._form', ['Imagem' => $Imagem])
                     </div>
 
                     <div class="card-footer bg-white d-flex justify-content-between">

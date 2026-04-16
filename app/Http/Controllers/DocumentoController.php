@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\Models\Documento;
 
 class DocumentoController extends Controller
 {
@@ -11,7 +12,8 @@ class DocumentoController extends Controller
      */
     public function index()
     {
-        //
+        $documentos = Documento::all();
+        return view('documentos.index', compact('documentos'));
     }
 
     /**
@@ -19,7 +21,7 @@ class DocumentoController extends Controller
      */
     public function create()
     {
-        //
+        return view('documentos.create');
     }
 
     /**
@@ -27,7 +29,13 @@ class DocumentoController extends Controller
      */
     public function store(Request $request)
     {
-        //
+        $validated = $request->validate([
+            'title' => 'required'
+        ]);
+        $documento = new Documento();
+        $documento->save($validated);
+        return redirect()->route('documentos.index');
+        return view('documentos.index');
     }
 
     /**
@@ -35,7 +43,7 @@ class DocumentoController extends Controller
      */
     public function show(string $id)
     {
-        //
+        return view('documentos.index');
     }
 
     /**
@@ -43,7 +51,7 @@ class DocumentoController extends Controller
      */
     public function edit(string $id)
     {
-        //
+        return view('documentos.edit');
     }
 
     /**
@@ -51,7 +59,7 @@ class DocumentoController extends Controller
      */
     public function update(Request $request, string $id)
     {
-        //
+        return view('documentos.index');
     }
 
     /**
@@ -59,6 +67,9 @@ class DocumentoController extends Controller
      */
     public function destroy(string $id)
     {
-        //
+        $documento = new Documento();
+        $documento->delete();
+            return redirect()
+            ->route('documentos.index');
     }
 }

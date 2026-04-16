@@ -9,11 +9,11 @@
         <div class="container-fluid">
             <div class="d-flex justify-content-between align-items-center flex-wrap">
                 <div>
-                    <h1 class="m-0 text-dark font-weight-bold">Documentos de Produtos</h1>
+                    <h1 class="m-0 text-dark font-weight-bold">Imagens Cadastradas</h1>
                     <small class="text-muted">Gerencie as imagens.</small>
                 </div>
                 <div class="mt-2 mt-md-0">
-                    <a href="{{ route('imagem.create') }}" class="btn btn-primary shadow-sm">
+                    <a href="{{ route('imagens.create') }}" class="btn btn-primary shadow-sm">
                         <i class="fas fa-plus-circle mr-1"></i> Nova Imagem
                     </a>
                 </div>
@@ -44,7 +44,7 @@
                             </h3>
                         </div>
                         <div class="col-md-4 mt-3 mt-md-0">
-                            <form method="GET" action="{{ route('imagem.index') }}">
+                            <form method="GET" action="{{ route('imagens.index') }}">
                                 <div class="input-group">
                                     <input type="text" name="search" class="form-control"
                                            placeholder="Buscar por nome..."
@@ -53,7 +53,7 @@
                                         <button class="btn btn-outline-secondary" type="submit">
                                             <i class="fas fa-search"></i>
                                         </button>
-                                        <a href="{{ route('imagem.index') }}" class="btn btn-outline-danger">
+                                        <a href="{{ route('imagens.index') }}" class="btn btn-outline-danger">
                                             <i class="fas fa-times"></i>
                                         </a>
                                     </div>
@@ -64,7 +64,7 @@
                 </div> -->
 
                 <div class="card-body p-0">
-                    @if(count($imagem))
+                    {{-- @if(count($imagem))
                         <div class="table-responsive">
                             <table class="table table-hover align-middle mb-0">
                                 <thead class="bg-light">
@@ -117,7 +117,7 @@
                                 </tbody>
                             </table>
                         </div>
-                    @else
+                    @else --}}
                         <div class="text-center py-5">
                             <div class="mb-3">
                                 <i class="fas fa-folder-open text-muted" style="font-size: 3rem;"></i>
@@ -126,11 +126,11 @@
                             <p class="text-muted mb-4">
                                 Ainda não há imagem cadastrada ou nenhuma corresponde à busca realizada.
                             </p>
-                            <a href="{{ route('imagem.create') }}" class="btn btn-primary">
+                            <a href="{{ route('imagens.create') }}" class="btn btn-primary">
                                 <i class="fas fa-plus-circle mr-1"></i> Cadastrar primeira imagem
                             </a>
                         </div>
-                    @endif
+                    {{-- @endif --}}
                 </div>
 
 

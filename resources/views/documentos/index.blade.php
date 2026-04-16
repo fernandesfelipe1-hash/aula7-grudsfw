@@ -9,7 +9,7 @@
         <div class="container-fluid">
             <div class="d-flex justify-content-between align-items-center flex-wrap">
                 <div>
-                    <h1 class="m-0 text-dark font-weight-bold">Documentos</h1>
+                    <h1 class="m-0 text-dark font-weight-bold">Documentos cadastrados</h1>
                     <small class="text-muted">Gerencie os documentos.</small>
                 </div>
                 <div class="mt-2 mt-md-0">
@@ -122,7 +122,7 @@
                             <div class="mb-3">
                                 <i class="fas fa-folder-open text-muted" style="font-size: 3rem;"></i>
                             </div>
-                            <h5 class="font-weight-bold text-dark">Nenhum documento encontrada</h5>
+                            <h5 class="font-weight-bold text-dark">Nenhum documento encontrado</h5>
                             <p class="text-muted mb-4">
                                 Ainda não há documentos cadastrados ou nenhum corresponde à busca realizada.
                             </p>
